@@ -1,5 +1,3 @@
 data/
-model/
-artifacts/
 __pycache__/
 *.py[cod]
