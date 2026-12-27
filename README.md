@@ -15,3 +15,20 @@ path before starting Streamlit. The model should use the class order shown in
 the notebook: glioma, meningioma, no tumor, and pituitary tumor.
 
 The app is for educational use only and is not a medical diagnostic tool.
+
+## Train the model
+
+The MRI dataset is expected to be extracted under `data/`, with `Training/`
+and `Testing/` directories and one folder per class. This repository's dataset
+is already extracted in that layout. Train the model and generate evaluation
+artifacts with:
+
+```bash
+python train.py
+```
+
+By default, the script trains for 20 epochs, saves the model to
+`model/brain_tumor_model.keras` for the Streamlit app, and writes the training
+history plot, test-set confusion matrix, and classification report under
+`artifacts/`. Use `--epochs`, `--batch-size`, `--data-dir`, `--model-path`, or
+`--artifacts-dir` to override those defaults.

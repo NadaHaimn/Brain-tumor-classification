@@ -2,3 +2,6 @@ streamlit>=1.41
 tensorflow>=2.16
 numpy>=1.26
 Pillow>=10.0
+opencv-python-headless>=4.9
+matplotlib>=3.8
+scikit-learn>=1.4
