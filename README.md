@@ -1,5 +1,10 @@
 # Brain-tumor-classification
 
+[![Live Streamlit Demo](https://img.shields.io/badge/🚀_Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://brain-tumor-classification-n6sw9gzc2qzhipwlvuw2vt.streamlit.app/)
+
+> **Try it live:** https://brain-tumor-classification-n6sw9gzc2qzhipwlvuw2vt.streamlit.app/
+
+
 ## Streamlit app
 
 Install the app dependencies and launch the interface:
